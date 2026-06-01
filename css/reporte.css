@@ -1,0 +1,224 @@
+:root {
+    --bg-main: #e3edf7;
+    --bg-panel: #ffffff;
+    --primary-color: #2575fc;
+    --text-dark: #333333;
+    --text-muted: #777777;
+    --accent-blue: #1a73e8;
+    --danger-bg: #ffebee;
+    --danger-text: #c62828;
+    --border-color: #e0e6ed;
+    --active-item: #e8f0fe;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* 1. ESTILOS DE LA BARRA LATERAL */
+.sidebar {
+    width: 240px;
+    background-color: var(--bg-panel);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    margin-bottom: 30px;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: var(--accent-blue);
+}
+
+.logo-area h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.menu-item i {
+    font-size: 1.1rem;
+    width: 20px;
+     color: var(--text-muted);
+}
+
+.menu-item:hover, .menu-item.active {
+    background-color: var(--active-item);
+    color: var(--accent-blue);
+    border-left-color: var(--accent-blue);
+}
+
+/*.menu-item:hover i, .menu-item.active i {
+    color: var(--accent-blue);
+}*/
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* TOPBAR */
+.topbar {
+    height: 60px;
+    background-color: #b3d1ff; /* Color azul superior de la imagen */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.search-bar {
+    background: var(--bg-panel);
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 8px;
+    width: 400px;
+    gap: 10px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 0.95rem;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.user-profile i {
+    cursor: pointer;
+}
+
+/*estilos para donde estaran los expedientes*/
+
+.segundo-contenedor{
+    width: 100%;
+    padding: 15px 15px;
+    height: 89vh;
+    
+}
+.panel{
+    height: 100%;
+    width: 100%;
+    border-radius: 8px;
+    
+
+}
+.panel-head{
+    display: flex;
+    flex-direction: row;
+
+
+}
+.derecha{
+    width: 100%;
+    height: 100vh;
+    border-radius: 8px;
+    background-color: rgb(253, 253, 253);
+    padding: 15px 15px;
+    overflow: scroll;
+    
+}
+.arriba{
+    height: 45px;
+    width: 100%;
+}
+.panel-head h3{
+    font-weight: 20px;
+    font-size: 30px;
+    margin: 5px;
+
+}
+.nota{
+    height: 70px;
+    width: 100%;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+
+}
+.notis{
+    border-radius: 10px 10px 10px 10px;
+    background-color: #a3e9be;
+    width: 80%;
+    border: solid rgb(189, 240, 210);
+    height: 85%;
+}
+.padre{
+    width: 100%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px;
+}
+.hijos{
+    width: 90%;
+    height: 80px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #edf3ed;
+    text-align: left;
+    border: solid rgb(181, 231, 181);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    
+}
+.circulo{
+    height:40px;
+    width: 80px;
+    background-color: rgb(85, 238, 85);
+    color: green;
+    border-radius: 20px 20px;
+    text-align: center;
+
+}

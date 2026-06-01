@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/consultas.css">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="logo-area">
+                <h2>Enfermería</h2>
+            </div>
+            <nav class="menu">
+                <a href="../index.html" class="menu-item active"><i class="fa-solid fa-folder"></i> Expedientes</a>
+                <a href="../enlaces/consultas.html" class="menu-item"><i class="fa-solid fa-user-doctor"></i>
+                    Consultas</a>
+                <a href="../enlaces/inventario.html" class="menu-item"><i class="fa-solid fa-boxes-stacked"></i>
+                    Inventario</a>
+                <a href="./reporte.html" class="menu-item"><i class="fa-solid fa-chart-bar"></i> Reportes</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Buscar alumno por nombre o ID...">
+                </div>
+                <div class="user-profile">
+                    <i class="fa-solid fa-bell notification-icon"></i>
+                    <i class="fa-solid fa-circle-question"></i>
+                </div>
+            </header>
+            <div class="segundo-contenedor">
+                <section class="panel">
+                    <div class="panel-head">
+                        <div class="derecha">
+                            <div class="arriba">
+                                <h3>consultas de este mes</h3>
+                                <div class="cajaBoton">
+                                    <button class="boton" id="consulta">+ nueva consulta</button>
+                                </div>
+                            </div>
+                            <div class="guardados">
+                                <div class="guarda">
+                                    <h4>
+                                        maria angeles
+                                    </h4>
+                                </div>
+                                <div class="guarda">
+                                    <h4>
+                                        juan becoba
+                                    </h4>
+                                </div>
+                                <div class="guarda">
+                                    <h4>
+                                        ramon gaema
+                                    </h4>
+                                </div>
+                                <div class="guarda">
+                                    <h4>
+                                        luis pablo
+                                    </h4>
+                                </div>
+                                <div class="guarda">
+                                    <h4>
+                                        pedri ethoa
+                                    </h4>
+                                </div>
+                                <div class="guarda">
+                                    <h4>
+                                        maria angeles
+                                    </h4>
+                                </div>
+                                <div class="guarda">
+                                    <h4>
+                                        juan becoba
+                                    </h4>
+                                </div>
+                                <div class="guarda">
+                                    <h4>
+                                        ramon gaema
+                                    </h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="izquierda">
+                            <div class="modal" id="modal">
+                                <div class="contenido-modal">
+                                    <div class="header">
+                                        <h2>registrar nueva consulta</h2>
+                                        <span id="btnCerrarModal">&times;</span>
+                                    </div>
+                                    <div class="contenido">
+                                        <form action="" id="formu">
+                                            <div class="grupo-input">
+                                                <span>Nombre:</span>
+                                                <input id="nombre" class="" type="text" placeholder="Ingrese tu nombre">
+                                                <div id="error-nombre" class="error-mensaje"></div>
+                                            </div>
+                                            <div class="grupos-inputs">
+                                                <div class="grupo-input">
+                                                    <span>Primer Apellido:</span>
+                                                    <input id="apeluno" class="" type="text"
+                                                        placeholder="Ingrese tu primer apellido">
+                                                    <div id="error-apeluno" class="error-mensaje"></div>
+                                                </div>
+                                                <div class="grupo-input">
+                                                    <span>Segundo Apellido:</span>
+                                                    <input id="apeldos" class="" type="text"
+                                                        placeholder="Ingrese tu segundo apellido">
+                                                    <div id="error-apeldos" class="error-mensaje"></div>
+                                                </div>
+                                            </div>
+                                            <div class="grupo-input">
+                                                <span>Correo Electronico:</span>
+                                                <input id="correo" type="text" class="" placeholder="Ingrese tu E-mail">
+                                                <div id="error-correo" class="error-mensaje"></div>
+                                            </div>
+                                            <div class="grupos-inputs">
+                                                <div class="grupo-input">
+                                                    <span>Telefono:</span>
+                                                    <input id="telefono" type="text" class=""
+                                                        placeholder="Ingrese tu nº de telefono">
+                                                    <div id="error-telefono" class="error-mensaje">Nombre no valido
+                                                    </div>
+                                                </div>
+                                                <div class="grupo-input">
+                                                    <span>Edad:</span>
+                                                    <input id="edad" type="text" class="" placeholder="Ingrese tu edad">
+                                                    <div id="error-edad" class="error-mensaje">Nombre no valido</div>
+                                                </div>
+                                            </div>
+                                            <input type="submit" value="Registrate">
+                                        </form>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

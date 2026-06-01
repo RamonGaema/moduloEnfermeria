@@ -1,0 +1,243 @@
+:root {
+    --bg-main: #e3edf7;
+    --bg-panel: #ffffff;
+    --primary-color: #2575fc;
+    --text-dark: #333333;
+    --text-muted: #777777;
+    --accent-blue: #1a73e8;
+    --danger-bg: #ffebee;
+    --danger-text: #c62828;
+    --border-color: #e0e6ed;
+    --active-item: #e8f0fe;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.app-container {
+    display: flex;
+    height: 2000px;
+    width: 100%;
+}
+
+/* 1. ESTILOS DE LA BARRA LATERAL */
+.sidebar {
+    width: 240px;
+    background-color: var(--bg-panel);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    margin-bottom: 30px;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: var(--accent-blue);
+}
+
+.logo-area h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.menu-item i {
+    font-size: 1.1rem;
+    width: 20px;
+     color: var(--text-muted);
+}
+
+.menu-item:hover, .menu-item.active {
+    background-color: var(--active-item);
+    color: var(--accent-blue);
+    border-left-color: var(--accent-blue);
+}
+
+/*.menu-item:hover i, .menu-item.active i {
+    color: var(--accent-blue);
+}*/
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 100%;
+}
+
+/* TOPBAR */
+.topbar {
+    height: 60px;
+    background-color: #b3d1ff; /* Color azul superior de la imagen */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+}
+
+.search-bar {
+    background: var(--bg-panel);
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    border-radius: 8px;
+    width: 400px;
+    gap: 10px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 0.95rem;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.user-profile i {
+    cursor: pointer;
+}
+
+/*estilos para donde estaran los expedientes*/
+
+.segundo-contenedor{
+    width: 100%;
+    padding: 15px 15px;
+    height:100%;
+    
+}
+.panel{
+    height: 100%;
+    width: 100%;
+    border-radius: 8px;
+    
+
+}
+.panel-head{
+    display: flex;
+    flex-direction: row;
+
+}
+/*esta es la caja que contendra a todas las demas*/
+.derecha{
+    width: 100%;
+    height: 900px;
+    height: auto;
+    background-color: rgb(250, 250, 250);
+    /*display: flex;
+    justify-content: space-between;*/
+    border-radius: 10px 10px 10px 10px;
+    padding: 10px;
+    overflow: scroll;
+}
+.arriba{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+}
+.panel-head h3{
+    font-weight: 20px;
+    font-size: 30px;
+    margin: 5px;
+
+}
+.cajaBoton{
+    height: 50px;
+    width: 20%;
+    padding: 5px;
+    
+}
+.boton{
+    height: 100%;
+    width: 100%;
+    border-style: none;
+    font-size: large;
+    border-radius: 10px;
+    background-color: #d4e6ec;
+}
+/*la cja de las 3 cajitas*/
+.cajas{
+    height: 110px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    padding: 8px;
+    margin: 5px;
+}
+.cuadros{
+    height: 100px;
+    width: 25%;
+    background-color: #d3ebdf;
+    border-radius: 10px 10px 10px 10px;
+    
+
+}
+/*la caja de la tabla*/
+.contenedor-tabla{
+    width: 100%;
+    height: 120%;
+    padding: 15px;
+}
+.tabla-completa{
+    border-collapse: collapse;
+    width: 100%;
+    text-align: left;
+    border-radius: 10px 10px 10px 10px;
+}
+.tabla-completa thead tr {
+    background-color: #0e721f;
+    color: #ffffff;
+    font-weight: bold;
+}
+.tabla-completa th, 
+.tabla-completa td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e2e8f0;
+}
+.tabla-completa tbody tr:hover {
+    background-color: #cdeedd;
+    transition: background-color 0.2s ease;
+}
