@@ -160,27 +160,49 @@ body {
 
 }
 .derecha{
-    width: 50%;
+    width: 60%;
     height: 100vh;
     border-radius: 8px;
-    background-color: rgb(175, 216, 175);
+    background-color: rgb(167, 240, 167);
+    margin: 2px;
     
 }
 .izquierda{
-    width: 50%;
+    width: 40%;
     height: 100vh;
     border-radius: 8px;
     background-color: rgb(174, 240, 174);
-    margin: 5px;
+    margin: 2px;
     padding: 10px;
 }
 .panel-head h3{
-    font-weight: 20px;
-    font-size: 30px;
+    font-weight: 15px;
+    font-size: 25px;
     margin: 5px;
 
 }
-.cajaBoton{
-    height: 100px;
-    width: 15%;
+.contenedor-registro{
+    height: 1000px;
+    width: 100%;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
 }
+.registros{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 70px;
+    width: 90%;
+    background-color: #f5f1f1;
+    margin: 5px;
+    padding: 8px;
+}
+.agregar{
+    width: 90px;
+    height: 70%;
+    border-style: none;
+    background-color: #f7d7d7;
+}
+
+

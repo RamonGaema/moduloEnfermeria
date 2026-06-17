@@ -100,42 +100,64 @@
                                     <div class="contenido">
                                         <form action="" id="formu">
                                             <div class="grupo-input">
-                                                <span>Nombre:</span>
-                                                <input id="nombre" class="" type="text" placeholder="Ingrese tu nombre">
+                                                <span>Nombre y apellidos:</span>
+                                                <input id="nombre" class="" type="text" placeholder="Ingrese tu nombre copmpleto">
                                                 <div id="error-nombre" class="error-mensaje"></div>
                                             </div>
                                             <div class="grupos-inputs">
                                                 <div class="grupo-input">
-                                                    <span>Primer Apellido:</span>
-                                                    <input id="apeluno" class="" type="text"
-                                                        placeholder="Ingrese tu primer apellido">
+                                                    <span>especialidad:</span>
+                                                    <select name="" id="">
+                                                        <option value="DAW">DAW</option>
+                                                        <option value="ASIR">ASIR</option>
+                                                        <option value="TELECOM">TELECOM</option>
+                                                    </select>
                                                     <div id="error-apeluno" class="error-mensaje"></div>
                                                 </div>
                                                 <div class="grupo-input">
-                                                    <span>Segundo Apellido:</span>
-                                                    <input id="apeldos" class="" type="text"
+                                                    <span>fecha:</span>
+                                                    <input id="apeldos" class="" type="date"
                                                         placeholder="Ingrese tu segundo apellido">
                                                     <div id="error-apeldos" class="error-mensaje"></div>
                                                 </div>
                                             </div>
                                             <div class="grupo-input">
-                                                <span>Correo Electronico:</span>
-                                                <input id="correo" type="text" class="" placeholder="Ingrese tu E-mail">
+                                                <span>motivo de consulta:</span>
+                                                <input id="correo" type="text" class="" placeholder="motivo de la consulta">
                                                 <div id="error-correo" class="error-mensaje"></div>
                                             </div>
                                             <div class="grupos-inputs">
                                                 <div class="grupo-input">
-                                                    <span>Telefono:</span>
+                                                    <span>analiticas:</span>
                                                     <input id="telefono" type="text" class=""
-                                                        placeholder="Ingrese tu nº de telefono">
+                                                        placeholder="cuales son las analiticas">
                                                     <div id="error-telefono" class="error-mensaje">Nombre no valido
                                                     </div>
                                                 </div>
                                                 <div class="grupo-input">
-                                                    <span>Edad:</span>
-                                                    <input id="edad" type="text" class="" placeholder="Ingrese tu edad">
+                                                    <span>resultado:</span>
+                                                    <select name="hola" id="selecciona">
+                                                        <option value="positivo">positivo</option>
+                                                        <option value="negativo">negativo</option>
+                                                    </select>
                                                     <div id="error-edad" class="error-mensaje">Nombre no valido</div>
                                                 </div>
+                                                
+                                            </div>
+                                            <div class="grupo-input">
+                                                <span>diagnostico:</span>
+                                                <input id="correo" type="text" class="" placeholder="cual es el diagnostico">
+                                                <div id="error-correo" class="error-mensaje"></div>
+                                            </div>
+                                            <div class="grupo-input">
+                                                <span>tratamiento:</span>
+                                                <input id="correo" type="text" class="" placeholder="cual es el tratamiento">
+                                                <div id="error-correo" class="error-mensaje"></div>
+                                            </div>
+                                            <div class="grupo-input">
+                                                <span>seguimiento y administracion del paciente:</span>
+                                                <input id="correo" type="text" class="" placeholder="ingrese los dias">
+                                                <div id="error-correo" class="error-mensaje"></div>
                                             </div>
                                             <input type="submit" value="Registrate">
                                         </form>
@@ -149,6 +171,7 @@
                 </section>
             </div>
         </main>
+        <script src="../js/consultas.js"></script>
     </div>
 </body>
 
